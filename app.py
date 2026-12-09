@@ -13,8 +13,7 @@ st.set_page_config(
     layout="wide"
 )
 
-DATA_DIR = Path(__file__).parent / "dashboard_data"
-
+DATA_DIR = Path(__file__).resolve().parent
 st.title("📊 Enterprise Retail Sales Intelligence")
 st.caption(
     "Interactive analysis of the UCI Online Retail dataset | "
