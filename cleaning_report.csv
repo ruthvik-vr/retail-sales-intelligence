@@ -1,0 +1,10 @@
+Metric,Value
+Original rows,541909.0
+Exact duplicates removed,5268.0
+Rows after deduplication,536641.0
+Completed sales rows,524878.0
+Return/credit rows,1336.0
+Cancellation rows,9251.0
+Zero-price rows,1174.0
+Review rows,2.0
+Final sales revenue,10642110.8
